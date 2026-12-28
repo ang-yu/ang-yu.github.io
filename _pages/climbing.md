@@ -179,5 +179,11 @@ As a complement to running, I have also been doing indoor bouldering. I'm keepin
       <td>No</td>
       <td>2026</td>
     </tr>
+    <tr>
+      <td>Yokohama</td>
+      <td>D.Bouldering</td>
+      <td>No</td>
+      <td>2026</td>
+    </tr>
   </tbody>
 </table>
